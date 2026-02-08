@@ -1,0 +1,43 @@
+.layout {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.layout-nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1.5rem;
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.layout-nav a {
+  color: #0f3460;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.layout-nav a:hover {
+  text-decoration: underline;
+}
+
+.layout-logout {
+  margin-left: auto;
+  padding: 0.4rem 0.75rem;
+  background: transparent;
+  color: #666;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.layout-logout:hover {
+  background: #f5f5f5;
+  color: #333;
+}
+
+.layout-main {
+  padding: 0;
+}
